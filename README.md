@@ -1,25 +1,42 @@
-# Hi ![](https://user-images.githubusercontent.com/18350557/176309783-0785949b-9127-417c-8b55-ab5a4333674e.gif) My name is Peerapat Sawaengram
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=220&amp;color=0:0F172A,55:065F46,100:10B981&amp;text=Peerapat%20Sawaengram&amp;fontColor=FFFFFF&amp;fontSize=58&amp;fontAlignY=40&amp;animation=fadeIn&amp;section=header" alt="Peerapat Sawaengram">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=10B981&center=true&vCenter=true&width=700&lines=Software+Engineering+Student+%F0%9F%8C%B1;Welcome+to+my+profile!+%F0%9F%9A%80)](https://git.io/typing-svg)
+  <p>
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&amp;pause=1200&amp;color=0D9488&amp;center=true&amp;vCenter=true&amp;width=460&amp;lines=%24+whoami;Software+Engineering+Student+%F0%9F%8C%B1;%24+open+portfolio" alt="Peerapat Sawaengram, Software Engineering Student">
+  </p>
 
-## 🌐 Portfolio
-[![Portfolio](https://img.shields.io/badge/🌱_My_Portfolio-Next.js-10b981?style=for-the-badge)](https://port-seven-zeta-17.vercel.app)
+  <p>
+    <a href="https://port-seven-zeta-17.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Next.js-047857?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Open portfolio"></a>
+    <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-334155?style=for-the-badge" alt="Jump to Tech Stack"></a>
+    <a href="#get-in-touch"><img src="https://img.shields.io/badge/Contact-334155?style=for-the-badge" alt="Jump to contact details"></a>
+  </p>
+</div>
 
+## Tech Stack
 
-## Stack
+### 💻 Languages & Markup
 
-### Programming Language
-![My Skills Tool](https://go-skill-icons.vercel.app/api/icons?i=py,js,ts,java,html,css&theme=dark)
+![Python, JavaScript, TypeScript, Java, HTML, and CSS](https://go-skill-icons.vercel.app/api/icons?i=py,js,ts,java,html,css&theme=dark)
 
-### Framework
-![My Skills Tool](https://go-skill-icons.vercel.app/api/icons?i=nextjs,react,vue,tailwind,hono&theme=dark)
+### ⚡ Frameworks & Libraries
 
-### DevOps
-![My Skills DevOps](https://go-skill-icons.vercel.app/api/icons?i=git,github,gitlab,docker,vercel,aws&theme=dark)
+![Next.js, React, Vue, Tailwind CSS, and Hono](https://go-skill-icons.vercel.app/api/icons?i=nextjs,react,vue,tailwind,hono&theme=dark)
 
-### Tool
-![My Skills Tool](https://go-skill-icons.vercel.app/api/icons?i=vscode,figma,clickup,postman,discord,excel,word,powerpoint,chatgpt,claude,canva,gemini&theme=dark)
+### ☁️ Version Control & DevOps
 
-## 📫 Contact
-[![Email](https://img.shields.io/badge/Email-peerapatpt292@gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:peerapatpt292@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-pee--peerapat-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/pee-peerapat)
+![Git, GitHub, GitLab, Docker, Vercel, and AWS](https://go-skill-icons.vercel.app/api/icons?i=git,github,gitlab,docker,vercel,aws&theme=dark)
+
+<details>
+  <summary><strong>🧰 Show tools</strong></summary>
+
+![VS Code, Figma, ClickUp, Postman, Discord, and Excel](https://go-skill-icons.vercel.app/api/icons?i=vscode,figma,clickup,postman,discord,excel&theme=dark)  
+![Word, PowerPoint, ChatGPT, Claude, Canva, and Gemini](https://go-skill-icons.vercel.app/api/icons?i=word,powerpoint,chatgpt,claude,canva,gemini&theme=dark)
+
+</details>
+
+## Get in Touch
+
+[![Email Peerapat](https://img.shields.io/badge/Email-peerapatpt292%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:peerapatpt292@gmail.com)
+[![Peerapat on LinkedIn](https://img.shields.io/badge/LinkedIn-pee--peerapat-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/pee-peerapat)
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=100&amp;color=0:0F172A,55:065F46,100:10B981&amp;section=footer" alt="">
