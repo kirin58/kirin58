@@ -8,6 +8,7 @@
   <p>
     <a href="https://port-seven-zeta-17.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Next.js-047857?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Open portfolio"></a>
     <a href="#tech-stack"><img src="https://img.shields.io/badge/Tech_Stack-334155?style=for-the-badge" alt="Jump to Tech Stack"></a>
+    <a href="#contribution-arcade"><img src="https://img.shields.io/badge/Pac--Man-334155?style=for-the-badge" alt="Jump to the Pac-Man contribution graph"></a>
     <a href="#get-in-touch"><img src="https://img.shields.io/badge/Contact-334155?style=for-the-badge" alt="Jump to contact details"></a>
   </p>
 </div>
@@ -33,6 +34,13 @@
 ![Word, PowerPoint, ChatGPT, Claude, Canva, and Gemini](https://go-skill-icons.vercel.app/api/icons?i=word,powerpoint,chatgpt,claude,canva,gemini&theme=dark)
 
 </details>
+
+## Contribution Arcade
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pacman-contribution-graph-dark.svg">
+  <img width="100%" src="./assets/pacman-contribution-graph.svg" alt="Pac-Man and ghosts move through Peerapat's GitHub contribution calendar">
+</picture>
 
 ## Get in Touch
 
